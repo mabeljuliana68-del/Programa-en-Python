@@ -31,4 +31,4 @@ Total de títulos que cumplen ambos criterios: 4
 ```
 
 ## Autor
-[NOMBRE COMPLETO] - Grupo [NÚMERO DE GRUPO]
+Mabel Juliana Artunduaga - Grupo 213022_745
